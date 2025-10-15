@@ -1,0 +1,6 @@
+ms122;Samsung;1400.0;2;Samsung
+MS456;I phone 17;1240.0;4;Apple
+MS223;vivo x200 ultra;1400.0;2;vivo
+MS111;samsung s22 ultra;1200.0;3;samsung
+MS444;opple neo 9;1400.0;3;opple
+MS454;Xiaomi;1452.0;5;Xiaomi

@@ -1,0 +1,3 @@
+MS123;Iphone 17 Pro Max;1234.0;4;Apple
+MS124;Samsung S22 Ultra;1234.0;1;Samsung
+MS133;I Phone 9;1000.0;4;Apple
